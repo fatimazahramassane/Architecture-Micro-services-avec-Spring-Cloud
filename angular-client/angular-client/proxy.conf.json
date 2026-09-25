@@ -1,0 +1,1 @@
+{"/CUSTOMER-SERVICE/**":{"target":"http://localhost:8088","secure":false},"/INVENTORY-SERVICE/**":{"target":"http://localhost:8088","secure":false},"/BILLING-SERVICE/**":{"target":"http://localhost:8088","secure":false}}
